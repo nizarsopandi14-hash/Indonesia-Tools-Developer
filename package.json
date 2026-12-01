@@ -1,0 +1,83 @@
+{
+  "name": "indo-id-parser",
+  "version": "1.0.0",
+  "description": "Parse, validate, and extract structured information (birth date, age, gender, region) from Indonesian NIK (Nomor Induk Kependudukan / KTP number). Zero dependencies, fully offline.",
+  "keywords": [
+    "indonesia",
+    "indonesian",
+    "nik",
+    "ktp",
+    "parser",
+    "validator",
+    "validation",
+    "identity",
+    "identity-card",
+    "birth-date",
+    "age",
+    "gender",
+    "region",
+    "wilayah",
+    "kemendagri",
+    "dukcapil",
+    "offline",
+    "zero-dependency"
+  ],
+  "author": "ITD (Indonesia Tools Developer)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nizarsopandi14-hash/Indonesia-Tools-Developer.git"
+  },
+  "homepage": "https://github.com/nizarsopandi14-hash/Indonesia-Tools-Developer#readme",
+  "bugs": {
+    "url": "https://github.com/nizarsopandi14-hash/Indonesia-Tools-Developer/issues"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "examples",
+    "CHANGELOG.md",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "examples": "tsx examples/basic.ts && tsx examples/validation.ts && tsx examples/custom-dataset.ts",
+    "prepublishOnly": "npm run typecheck && npm run lint && npm run test && npm run build"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.18.0",
+    "@types/node": "^22.10.7",
+    "@vitest/coverage-v8": "^3.0.5",
+    "eslint": "^9.18.0",
+    "eslint-config-prettier": "^10.0.1",
+    "prettier": "^3.4.2",
+    "tsup": "^8.3.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3",
+    "typescript-eslint": "^8.20.0",
+    "vitest": "^3.0.5"
+  }
+}

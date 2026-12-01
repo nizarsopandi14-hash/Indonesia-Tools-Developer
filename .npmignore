@@ -1,0 +1,17 @@
+# The "files" field in package.json whitelists what npm publishes (dist/,
+# examples/, README.md, CHANGELOG.md, LICENSE). This file is a second line of
+# defence and only applies if the "files" field is ever removed.
+src/
+tests/
+scripts/
+coverage/
+node_modules/
+.github/
+tsconfig.json
+tsup.config.ts
+vitest.config.ts
+eslint.config.js
+.prettierrc
+.prettierignore
+.gitignore
+*.log
